@@ -10,6 +10,9 @@ cryptography, written in Lean 4 using Mathlib.
 - Binary modular exponentiation
 - Correctness and termination proofs
 
+- Euclidean algorithm
+- Extended Euclidean algorithm and Bézout coefficients
+
 ## Example
 
 ```lean
@@ -29,6 +32,8 @@ lake build
 ## Documentation
 
 - [Modular exponentiation](docs/modular-exponentiation.md)
+
+- [Euclidean algorithm](docs/euclidean-algorithm.md)
 
 ## Planned
 

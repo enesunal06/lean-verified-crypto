@@ -1,2 +1,3 @@
 import LeanVerifiedCrypto.ModularArithmetic
 import LeanVerifiedCrypto.ModularExponentiation
+import LeanVerifiedCrypto.EuclideanAlgorithm
